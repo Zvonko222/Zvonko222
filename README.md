@@ -1,4 +1,6 @@
-## Hi there 👋
+Hi there, I'm Zvonko Novak 👋
+
+Student & Developer from China
 
 <!--
 **Zvonko222/Zvonko222** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
